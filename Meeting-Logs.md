@@ -4,9 +4,15 @@ Finish user stories
 ~1 hr of VC
 
 # 2023-02-11
+## 6:10pm
 IR, Amaan, Faiyad
 Finished a good chunk of the mock ups
 ~2 hr of VC
+
+## 9:00pm
+Ayaan, Triaksh
+Reviewed CRC Cards
+~25 min of VC
 
 #2023-02-12
 ## 1:00PM
