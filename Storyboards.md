@@ -1,14 +1,14 @@
 # Player
-![player](https://user-images.githubusercontent.com/85580007/218524534-dbd8e904-d561-40c8-8346-8647f438daeb.png)
+![QRGo - Page 1](https://user-images.githubusercontent.com/85580007/218529732-c20295fe-845d-4466-a63d-66fd677a9ee6.png)
 
 # Player Profile
-![player profile](https://user-images.githubusercontent.com/85580007/218524557-c15b4c59-c549-499e-afc0-15742f36540f.png)
+![player profile](https://user-images.githubusercontent.com/85580007/218533262-06f91c8a-e7d8-459b-a2c1-60954526291c.png)
 
 # Scanning QR Code and Game Profile
-![scaning qr](https://user-images.githubusercontent.com/85580007/218524580-f56f34f7-f9d1-402b-b45c-81956a2ab0f5.png)
-
-# Scoring and Leaderboard 
-![scoring](https://user-images.githubusercontent.com/85580007/218524680-909d89f1-c2b4-43e8-8729-6ee6aa999c10.png)
+![scanning qr code](https://user-images.githubusercontent.com/85580007/218533279-82417ea9-041e-4b9d-8da2-70ed83d95a87.png)
 
 # Searching and Location
-![searching](https://user-images.githubusercontent.com/85580007/218524704-ebc4a891-aced-4b00-a0bf-890f636f3eda.png)
+![searching](https://user-images.githubusercontent.com/85580007/218533301-49ba75aa-f193-48ca-b654-0b82157b5631.png)
+
+# Scoring and Leaderboard 
+![scoring](https://user-images.githubusercontent.com/85580007/218533320-9dc285bc-8420-45c3-ad6d-c471840a630d.png)
