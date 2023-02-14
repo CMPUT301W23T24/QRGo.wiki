@@ -25,3 +25,9 @@
 * Amaan, IR, Faiyad
 * Finish mock up and storyboards
 * 4.5 hours VC
+
+#2023-02-14
+##4:00pm
+* Amaan, Ayaan, Faiyad, IR, Triaksh
+* Discussed meeting times for project during reading week, details for setting up the project (Branch protection, setting up a blank activity) 
+* .5hrs of VC
