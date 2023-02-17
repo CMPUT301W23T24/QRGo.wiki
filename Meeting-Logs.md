@@ -31,3 +31,11 @@
 * Amaan, Ayaan, Faiyad, IR, Triaksh
 * Discussed meeting times for project during reading week, details for setting up the project (Branch protection, setting up a blank activity) 
 * .5hrs of VC
+
+# 2023-02-16
+## 6:00pm
+* SCRUM MEETING
+* Amaan, Ayaan, Faiyad, IR
+* Met with Steven, discussed possible libraries to look into for pt3, confirmed marks pt2, as well as critiques
+* 45min in person
+```
