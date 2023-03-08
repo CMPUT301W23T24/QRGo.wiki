@@ -38,4 +38,24 @@
 * Amaan, Ayaan, Faiyad, IR
 * Met with Steven, discussed possible libraries to look into for pt3, confirmed marks pt2, as well as critiques
 * 45min in person
-```
+
+# 2023-02-21
+## 11:00am
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Met with the team to outline how we are going to tackle the half way point, set up the DB, and divide the team into two sections 
+* 2hr in person 
+
+# 2023-03-02
+## 6:00pm 
+* SCRUM MEETING
+* Ayaan, Faiyad, IR, Triaksh
+* Met with Steven, outlined our goals and what we plan to do next
+* 2hr in person
+
+# 2023-03-07
+## 4:00pm
+* Ayaan, Faiyad, IR, Triaksh
+* Discussed how the project is coming along, what our deadlines are by thursday and what our final goal should be by saturday 
+* Figured who will be tackling what in the QR team, who will be tackling what in the User team 
+* 1hr online
+
