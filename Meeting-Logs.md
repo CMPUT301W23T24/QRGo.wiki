@@ -59,3 +59,9 @@
 * Figured who will be tackling what in the QR team, who will be tackling what in the User team 
 * 1hr online
 
+# 2023-03-09
+## 6:00pm
+* SCRUM MEETING
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Figured out next plan of attack, finish XML for the user end, make sure the QR base is fully integrated from scanning to comments 
+* 1hr in person
