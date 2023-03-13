@@ -16,3 +16,9 @@ Welcome to QRGo!
 * [UI Mockup](https://github.com/CMPUT301W23T24/QRGo/wiki/UI-Mockup)
 * [Storyboards](https://github.com/CMPUT301W23T24/QRGo/wiki/Storyboards)
 
+### Project Part 3
+* [CRC cards](https://github.com/CMPUT301W23T24/QRGo/wiki/CRC-Cards)
+
+
+
+
