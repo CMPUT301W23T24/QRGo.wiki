@@ -18,7 +18,9 @@ Welcome to QRGo!
 
 ### Project Part 3
 * [CRC cards](https://github.com/CMPUT301W23T24/QRGo/wiki/CRC-Cards)
-
+* [JDOC](https://github.com/CMPUT301W23T24/QRGo/blob/main/docs/JDOC.zip)
+* [UML] ()
+* [UI REDUX] (https://github.com/CMPUT301W23T24/QRGo/wiki/UI-Mockup)
 
 
 
