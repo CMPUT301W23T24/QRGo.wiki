@@ -1,12 +1,12 @@
 # CRC Cards
 
 ![Camera](https://user-images.githubusercontent.com/103067921/218337276-f77da9c1-99de-47d5-be58-80f4694b9d20.png)
-![Database](https://user-images.githubusercontent.com/103067921/218337335-f52ac176-bbe2-44b9-a7f8-805d98dd97f3.png)
-![Map](https://user-images.githubusercontent.com/103067921/218337350-3f3dfe3b-7106-4116-a703-90a5f48cab16.png)
-![User](https://user-images.githubusercontent.com/103067921/218337365-a39746fe-28f8-4fec-ab36-98b66ce4b1b4.png)
+![Database](https://user-images.githubusercontent.com/89051845/224621063-bb4ea3db-92c7-4be9-8813-db3f87af77ef.png)
+![Map](https://user-images.githubusercontent.com/89051845/224621167-1d1738f0-37bc-455f-9b92-e7901ef936bd.png)
+![User](https://user-images.githubusercontent.com/89051845/224621235-98710121-273a-4ee8-b140-be05199dc1a3.png)
 ![Owner](https://user-images.githubusercontent.com/103067921/218337358-93fd2137-292f-4386-bce4-208f4333271d.png)
-![UserPost](https://user-images.githubusercontent.com/103067921/218337388-70c6cd82-f685-4852-9542-0b2b25e183c9.png)
-![UserProfile](https://user-images.githubusercontent.com/103067921/218337403-6738daf4-54cb-4cdf-97e5-fc34ded9ffdc.png)
+![QRDetails](https://user-images.githubusercontent.com/89051845/224621319-29749724-de46-4208-976c-6aa23b072b67.png)
+![UserProfile](https://user-images.githubusercontent.com/89051845/224621398-da5e85d9-e2fd-47f0-a63c-4c84d83d6937.png)
 ![UserSearch](https://user-images.githubusercontent.com/103067921/218337408-d948f38a-3293-4c6a-a817-a3e067df3514.png)
 
 
