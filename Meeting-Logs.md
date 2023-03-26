@@ -65,3 +65,27 @@
 * Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
 * Figured out next plan of attack, finish XML for the user end, make sure the QR base is fully integrated from scanning to comments 
 * 1hr in person
+
+# 2023-03-13
+## 4:00pm
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Figured out our next plans, who will be taking next user stories to work on 
+* 30min online
+
+# 2023-03-15
+## 6:00pm
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Met up with Steven and made sure our goals are up to standard 
+* 30min in person
+
+# 2023-03-21
+## 4:00pm
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Updates on the User stories and if anyone needed any help
+* 30min online
+
+# 2023-03-24
+## 6:00pm
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Met with Steven to ensure goals were up to line 
+* 45min online
