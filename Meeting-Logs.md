@@ -89,3 +89,15 @@
 * Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
 * Met with Steven to ensure goals were up to line 
 * 45min online
+
+# 2023-03-27
+## 4:00pm
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Updates on the leaderboard and testing 
+* 35min online
+
+# 2023-03-30
+## 5:30pm
+* Amaan, Ayaan, Faiyad, IR, Nathan, Triaksh
+* Finalizing project, what to prep for the project
+* 30min online
