@@ -12,6 +12,7 @@
 ![QR](https://user-images.githubusercontent.com/89051845/224622118-ddbe33d1-afd6-49d7-8629-0314bedea947.png)
 ![QRSearch](https://user-images.githubusercontent.com/89051845/224622220-001ec2a9-79a8-44d6-978e-e5079bc0ef5d.png)
 ![Scorebaord](https://user-images.githubusercontent.com/89051845/224622304-460d158e-0af5-4e99-a509-591d6305f39b.png)
+![UniqueScoreBoard](https://user-images.githubusercontent.com/103067921/229312472-df443d9b-bc17-485e-8dda-d3ed619d4cec.png)
 
 
 
