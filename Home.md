@@ -24,8 +24,8 @@ Welcome to QRGo!
 
 ### Project Part 4
 * [CRC cards](https://github.com/CMPUT301W23T24/QRGo/wiki/CRC-Cards)
-
 * [UML](https://github.com/CMPUT301W23T24/QRGo/wiki/UML)
 * [UI REDUX](https://github.com/CMPUT301W23T24/QRGo/wiki/UI-Mockup)
+* [Meeting Logs](https://github.com/CMPUT301W23T24/QRGo/wiki/Meeting-Logs)
 
 
