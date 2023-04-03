@@ -4,7 +4,6 @@
 ![Database](https://user-images.githubusercontent.com/89051845/224621063-bb4ea3db-92c7-4be9-8813-db3f87af77ef.png)
 ![Map](https://user-images.githubusercontent.com/89051845/224621167-1d1738f0-37bc-455f-9b92-e7901ef936bd.png)
 ![User](https://user-images.githubusercontent.com/89051845/224621235-98710121-273a-4ee8-b140-be05199dc1a3.png)
-![Owner](https://user-images.githubusercontent.com/103067921/218337358-93fd2137-292f-4386-bce4-208f4333271d.png)
 ![QRDetails](https://user-images.githubusercontent.com/89051845/224621319-29749724-de46-4208-976c-6aa23b072b67.png)
 ![UserProfile](https://user-images.githubusercontent.com/89051845/224621398-da5e85d9-e2fd-47f0-a63c-4c84d83d6937.png)
 ![UserSearch](https://user-images.githubusercontent.com/103067921/218337408-d948f38a-3293-4c6a-a817-a3e067df3514.png)
